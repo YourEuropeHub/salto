@@ -39,6 +39,19 @@
         "application_form": "https://www.salto-youth.net/tools/european-training-calendar/application-procedure/16992/application/"
     },
     {
+        "event_id": "15597",
+        "category": "Training Course",
+        "title": "CONSENT+ — Building Competence in Consent, Communication and Boundaries",
+        "url": "https://www.salto-youth.net/tools/european-training-calendar/training/consent-building-competence-in-consent-communication-and-boundaries.15597/",
+        "summary": "CONSENT+ is an international training course for youth workers exploring consent, communication, boundaries and relationships through inclusive, rights-based and trauma-sensitive approaches, with practical methods for everyday youth work.",
+        "participants_from": "Cyprus, Czech Republic, Estonia, Georgia, Moldova, Romania, Slovenia, Spain",
+        "date": "21-28 April 2027",
+        "location": "Bystré, Brno, Czech Republic",
+        "deadline": "10 January 2027",
+        "infopack": null,
+        "application_form": "https://docs.google.com/forms/d/e/1FAIpQLSd3bfbiUcWwsTLes_cKJEK034mBPMoTz2J64ck3LB1P2u36sw/viewform?usp=publish-editor"
+    },
+    {
         "event_id": "14943",
         "category": "Training Course",
         "title": "\"LET’S DARE THE INNER JOURNEY: FROM SELF TO US\" Training course",
@@ -50,6 +63,19 @@
         "deadline": "10 January 2027",
         "infopack": "https://www.salto-youth.net/tools/european-training-calendar/download/salto%5Ctrainingcalendar%5Cmodel%5CDownload-10912/Lets%20Dare%20the%20inner%20journey%202027%20Infopack%281%29.pdf",
         "application_form": "https://framaforms.org/sy-application-form-lets-dare-the-inner-journey-from-self-to-us-training-course-1780407694"
+    },
+    {
+        "event_id": "15572",
+        "category": "Conference – Symposium - Forum",
+        "title": "Equal Ground Q2: Access to Education & Employment: Beyond Access, Towards Opportunity",
+        "url": "https://www.salto-youth.net/tools/european-training-calendar/training/equal-ground-q2-access-to-education-employment-beyond-access-towards-opportunity.15572/",
+        "summary": "An online seminar exploring barriers to education and employment for refugees, migrants and stateless people, and how youth work and non-formal learning can create more inclusive pathways to opportunity.",
+        "participants_from": "Erasmus+ Youth Programme countries, Other countries in the world, Partner Countries Neighbouring the EU",
+        "date": "12 January 2027",
+        "location": "Online, Poland",
+        "deadline": "10 January 2027",
+        "infopack": null,
+        "application_form": "https://hub.enrmsc.org/events/equal-ground"
     },
     {
         "event_id": "15490",
