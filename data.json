@@ -1,18 +1,5 @@
 [
     {
-        "event_id": "15309",
-        "category": "Training Course",
-        "title": "ICT&SM 4.0: Advancing Digital Youth Work for Civic Engagement",
-        "url": "https://www.salto-youth.net/tools/european-training-calendar/training/ict-sm-4-0-advancing-digital-youth-work-for-civic-engagement.15309/",
-        "summary": "The project is designed to equip youth workers with digital skills and tools to strengthen civic participation and engage young people through Information and Communication Technology (ICT).",
-        "participants_from": "Cyprus, Czech Republic, Germany, Italy, Norway, Serbia",
-        "date": "12-20 February 2027",
-        "location": "Hemmersheim, Germany",
-        "deadline": "29 December 2026",
-        "infopack": "https://www.salto-youth.net/tools/european-training-calendar/download/salto%5Ctrainingcalendar%5Cmodel%5CDownload-11087/Infopack-Brezn%20ICT%26SM%204.0_compressed.pdf",
-        "application_form": "https://forms.gle/yAHZfRBHRngF6E5e9"
-    },
-    {
         "event_id": "15550",
         "category": "Training Course",
         "title": "Generations Together - Training Course on Strengthening Solidarity Through Youth Work",
@@ -24,6 +11,19 @@
         "deadline": "31 December 2026",
         "infopack": null,
         "application_form": "https://tcanetplatform.com/form/generations-together-training-co?source_entity_type=group&source_entity_id=1203#no-back"
+    },
+    {
+        "event_id": "15571",
+        "category": "E-learning",
+        "title": "Systemic Education: Intuition in Youth Work with Martijn Meima",
+        "url": "https://www.salto-youth.net/tools/european-training-calendar/training/systemic-education-intuition-in-youth-work-with-martijn-meima.15571/",
+        "summary": "Discover how systemic tools and intuition can help you better understand group dynamics, navigate challenges, and create more meaningful learning experiences for young people in this free, two-hour webinar with Martijn Meima.",
+        "participants_from": "Erasmus+ Youth Programme countries, Other countries in the world, Partner Countries Neighbouring the EU",
+        "date": "21 January 2027",
+        "location": "Zoom, Online, Netherlands",
+        "deadline": "31 December 2026",
+        "infopack": null,
+        "application_form": "https://forms.gle/m5HcFavg6EKzhCij6"
     },
     {
         "event_id": "15483",
@@ -104,17 +104,17 @@
         "application_form": "https://hub.enrmsc.org/events/european-dialogue-capacity-building-forum-2027"
     },
     {
-        "event_id": "15588",
+        "event_id": "15595",
         "category": "Training Course",
-        "title": "THE ARCHITECTS OF CRITICAL THINKING TC \"Simulation & Debriefing Facilitators Academy\", Małecz, Poland | Aug 19–24, 2027",
-        "url": "https://www.salto-youth.net/tools/european-training-calendar/training/the-architects-of-critical-thinking-tc-simulation-debriefing-facilitators-academy-maecz-poland-aug-19-24-2027.15588/",
-        "summary": "Join our Erasmus+ KA153 training in Poland (Aug 19–24, 2027) to master the SiD (Simulation & Debriefing) method, neuro-inclusive facilitation, and game design to counter disinformation among Gen Z. For youth workers & educators.",
-        "participants_from": "Bulgaria, Croatia, Lithuania, Poland, Romania",
-        "date": "19-24 August 2027",
-        "location": "Małecz (direct shuttle from Warsaw), Poland",
-        "deadline": "31 May 2027",
-        "infopack": null,
-        "application_form": "https://docs.google.com/forms/d/e/1FAIpQLSeW52I_eMbLepSQfwlSpVnRveLUCcMUm6eDczdMCU7oGYJj2g/viewform?usp=dialog"
+        "title": "Youth Digital Leaders: Empowering Youth Workers for a Safer Digital World",
+        "url": "https://www.salto-youth.net/tools/european-training-calendar/training/youth-digital-leaders-empowering-youth-workers-for-a-safer-digital-world.15595/",
+        "summary": "A 4-day, 20-hour training course for youth workers and educators on digital literacy, online safety, resilience and responsible participation. Based on the LED Youth Digital Leaders framework and its 4Cs: Content, Contact, Conduct and Contract.",
+        "participants_from": "Erasmus+ Youth Programme countries, Other countries in the world, Partner Countries Neighbouring the EU",
+        "date": "21-24 June 2027",
+        "location": "Rome, Italy",
+        "deadline": "7 May 2027",
+        "infopack": "https://www.salto-youth.net/tools/european-training-calendar/download/salto%5Ctrainingcalendar%5Cmodel%5CDownload-11227/Youth_Digital_Leaders_SALTO_Programme_Updated.pdf",
+        "application_form": "https://forms.gle/2BPL3do8h8SLxBkb8"
     },
     {
         "event_id": "15241",
@@ -128,6 +128,19 @@
         "deadline": "31 May 2027",
         "infopack": "https://www.salto-youth.net/tools/european-training-calendar/download/salto%5Ctrainingcalendar%5Cmodel%5CDownload-11055/Beige%20and%20Colorful%20Creative%20Importance%20of%20Education%20Trifold%20Brochure.png",
         "application_form": "https://form.jotform.com/262311148588056"
+    },
+    {
+        "event_id": "15588",
+        "category": "Training Course",
+        "title": "THE ARCHITECTS OF CRITICAL THINKING TC \"Simulation & Debriefing Facilitators Academy\", Małecz, Poland | Aug 19–24, 2027",
+        "url": "https://www.salto-youth.net/tools/european-training-calendar/training/the-architects-of-critical-thinking-tc-simulation-debriefing-facilitators-academy-maecz-poland-aug-19-24-2027.15588/",
+        "summary": "Join our Erasmus+ KA153 training in Poland (Aug 19–24, 2027) to master the SiD (Simulation & Debriefing) method, neuro-inclusive facilitation, and game design to counter disinformation among Gen Z. For youth workers & educators.",
+        "participants_from": "Bulgaria, Croatia, Lithuania, Poland, Romania",
+        "date": "19-24 August 2027",
+        "location": "Małecz (direct shuttle from Warsaw), Poland",
+        "deadline": "31 May 2027",
+        "infopack": null,
+        "application_form": "https://docs.google.com/forms/d/e/1FAIpQLSeW52I_eMbLepSQfwlSpVnRveLUCcMUm6eDczdMCU7oGYJj2g/viewform?usp=dialog"
     },
     {
         "event_id": "11591",
