@@ -1,31 +1,5 @@
 [
     {
-        "event_id": "15550",
-        "category": "Training Course",
-        "title": "Generations Together - Training Course on Strengthening Solidarity Through Youth Work",
-        "url": "https://www.salto-youth.net/tools/european-training-calendar/training/generations-together-training-course-on-strengthening-solidarity-through-youth-work.15550/",
-        "summary": "A 4-day training will give youth workers and other professionals chance to better understand what intergenerational solidarity is and how to foster positive and meaningful interactions among individuals and groups of different age, in their daily work.",
-        "participants_from": "Erasmus+ Youth Programme countries, Partner Countries Neighbouring the EU",
-        "date": "10-15 May 2027",
-        "location": "TBC, Azerbaijan",
-        "deadline": "31 December 2026",
-        "infopack": null,
-        "application_form": "https://tcanetplatform.com/form/generations-together-training-co?source_entity_type=group&source_entity_id=1203#no-back"
-    },
-    {
-        "event_id": "15571",
-        "category": "E-learning",
-        "title": "Systemic Education: Intuition in Youth Work with Martijn Meima",
-        "url": "https://www.salto-youth.net/tools/european-training-calendar/training/systemic-education-intuition-in-youth-work-with-martijn-meima.15571/",
-        "summary": "Discover how systemic tools and intuition can help you better understand group dynamics, navigate challenges, and create more meaningful learning experiences for young people in this free, two-hour webinar with Martijn Meima.",
-        "participants_from": "Erasmus+ Youth Programme countries, Other countries in the world, Partner Countries Neighbouring the EU",
-        "date": "21 January 2027",
-        "location": "Zoom, Online, Netherlands",
-        "deadline": "31 December 2026",
-        "infopack": null,
-        "application_form": "https://forms.gle/m5HcFavg6EKzhCij6"
-    },
-    {
         "event_id": "15483",
         "category": "Training Course",
         "title": "Our Feelings Deck: Training of Facilitators",
@@ -117,19 +91,6 @@
         "application_form": "https://forms.gle/2BPL3do8h8SLxBkb8"
     },
     {
-        "event_id": "15241",
-        "category": "Training Course",
-        "title": "Heritage Revised — New Media Approaches to Heritage Awareness in Youth Work",
-        "url": "https://www.salto-youth.net/tools/european-training-calendar/training/heritage-revised-new-media-approaches-to-heritage-awareness-in-youth-work.15241/",
-        "summary": "In Heritage Revised, youth trainers will experiment with VR, AR, 360° storytelling, interactive projection, digital storytelling, gamification and AI-supported creative tools.",
-        "participants_from": "Erasmus+ Youth Programme countries, Partner Countries Neighbouring the EU",
-        "date": "23-29 August 2027",
-        "location": "Romania",
-        "deadline": "31 May 2027",
-        "infopack": "https://www.salto-youth.net/tools/european-training-calendar/download/salto%5Ctrainingcalendar%5Cmodel%5CDownload-11055/Beige%20and%20Colorful%20Creative%20Importance%20of%20Education%20Trifold%20Brochure.png",
-        "application_form": "https://form.jotform.com/262311148588056"
-    },
-    {
         "event_id": "15588",
         "category": "Training Course",
         "title": "THE ARCHITECTS OF CRITICAL THINKING TC \"Simulation & Debriefing Facilitators Academy\", Małecz, Poland | Aug 19–24, 2027",
@@ -141,6 +102,19 @@
         "deadline": "31 May 2027",
         "infopack": null,
         "application_form": "https://docs.google.com/forms/d/e/1FAIpQLSeW52I_eMbLepSQfwlSpVnRveLUCcMUm6eDczdMCU7oGYJj2g/viewform?usp=dialog"
+    },
+    {
+        "event_id": "15241",
+        "category": "Training Course",
+        "title": "Heritage Revised — New Media Approaches to Heritage Awareness in Youth Work",
+        "url": "https://www.salto-youth.net/tools/european-training-calendar/training/heritage-revised-new-media-approaches-to-heritage-awareness-in-youth-work.15241/",
+        "summary": "In Heritage Revised, youth trainers will experiment with VR, AR, 360° storytelling, interactive projection, digital storytelling, gamification and AI-supported creative tools.",
+        "participants_from": "Erasmus+ Youth Programme countries, Partner Countries Neighbouring the EU",
+        "date": "23-29 August 2027",
+        "location": "Romania",
+        "deadline": "31 May 2027",
+        "infopack": "https://www.salto-youth.net/tools/european-training-calendar/download/salto%5Ctrainingcalendar%5Cmodel%5CDownload-11055/Beige%20and%20Colorful%20Creative%20Importance%20of%20Education%20Trifold%20Brochure.png",
+        "application_form": "https://form.jotform.com/262311148588056"
     },
     {
         "event_id": "11591",
